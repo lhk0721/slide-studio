@@ -1,0 +1,17 @@
+.body {
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  padding-top: 1rem;
+}
+.plots {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  justify-content: center;
+  gap: 4rem;
+}
+.plot {
+  height: 100%;
+  width: auto;
+}

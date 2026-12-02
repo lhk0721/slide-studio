@@ -1,0 +1,10 @@
+.body {
+  align-items: center;
+  gap: 2rem;
+}
+.eq {
+  flex-shrink: 0;
+}
+.brain {
+  border-radius: calc(var(--radius) * 0.6);
+}

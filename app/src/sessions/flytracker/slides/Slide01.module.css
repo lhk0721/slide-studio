@@ -1,0 +1,28 @@
+.slide {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0 6rem;
+  background: linear-gradient(120deg, var(--bg) 0%, var(--bg2) 60%, var(--bg3) 100%);
+}
+.main {
+  font-size: 3.5rem;
+  font-weight: var(--fw-black);
+  line-height: 1.2;
+  letter-spacing: -0.07rem;
+  color: var(--text);
+  word-break: keep-all;
+}
+.rule {
+  width: 3rem;
+  height: 3px;
+  background: var(--accent);
+  margin: 2rem 0 1.5rem;
+}
+.sub {
+  font-size: 1.25rem;
+  font-weight: var(--fw-bold);
+  color: var(--accent);
+}

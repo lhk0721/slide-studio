@@ -1,0 +1,62 @@
+.body {
+  align-items: center;
+  gap: 2.5rem;
+}
+.flow {
+  width: 17rem;
+  flex-shrink: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.node {
+  width: 100%;
+  padding: 1.1rem 1.25rem;
+  border-radius: calc(var(--radius) * 0.7);
+  background: var(--bg2);
+  text-align: center;
+  /* 위에서 아래로 한 칸씩 차례로 켜진다(6초에 한 바퀴) */
+  animation: ft-flow-node 6s ease-in-out infinite;
+  animation-delay: calc(var(--i) * 2s);
+}
+@keyframes ft-flow-node {
+  0%, 33%, 100% { background: var(--bg2); box-shadow: 0 0 0 0 transparent; }
+  8%, 25% { background: var(--accent-soft); box-shadow: 0 0 0 2px var(--accent); }
+}
+.k {
+  font-size: var(--fs-heading);
+  font-weight: var(--fw-bold);
+  color: var(--text);
+}
+.v {
+  margin-top: 0.3rem;
+  font-size: var(--fs-body);
+  color: var(--sub);
+  word-break: keep-all;
+}
+/* 아래로 향하는 화살표: 선과 화살촉 */
+.arrow {
+  position: relative;
+  width: 2px;
+  height: 2.25rem;
+  margin: 0.4rem 0 0.7rem;
+  background: var(--ghost);
+}
+.arrow::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -0.3rem;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-right: 2px solid var(--ghost);
+  border-bottom: 2px solid var(--ghost);
+  transform: translateX(-50%) rotate(45deg);
+}
