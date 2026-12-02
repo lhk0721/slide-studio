@@ -1,0 +1,13 @@
+.jobs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  font-size: 2.75rem;
+  font-weight: var(--fw-extrabold);
+  line-height: 1.2;
+  letter-spacing: -0.03em;
+  color: var(--ghost);
+}

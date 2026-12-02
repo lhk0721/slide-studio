@@ -11,6 +11,7 @@
 import inbodySlides from './inbody-u300/slides'
 import financialSlides from './financial-market/slides'
 import graduationSlides from './graduation-review/slides'
+import flytrackerSlides from './flytracker/slides'
 
 const sessions = [
   {
@@ -30,6 +31,12 @@ const sessions = [
     title: 'RackTracker · 졸업작품 심사 발표',
     description: '다시점 삼각측량과 소형 연산 장비를 이용한 파워랙의 모션캡처 스튜디오화 — 3분 발표 11장.',
     slides: graduationSlides,
+  },
+  {
+    id: 'flytracker',
+    title: 'FlyTracker · 초파리와 포획기의 적대적 학습',
+    description: '발전하는 환경 속 초파리와 포획기의 적대적 학습 — 7분 발표.',
+    slides: flytrackerSlides,
   },
 ]
 
